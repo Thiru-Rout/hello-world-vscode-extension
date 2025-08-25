@@ -1,0 +1,28 @@
+# Node.js dependencies
+node_modules/
+
+# VS Code extension package files
+*.vsix
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+
+# VS Code settings (leave launch.json etc. if you want)
+.vscode/*
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Build output (if you later add build steps)
+out/
+dist/
+
+# Environment files
+.env
+.env.*

@@ -1,0 +1,24 @@
+{
+  "name": "dynamic-banner-extension",
+  "displayName": "Dynamic Banner Extension",
+  "description": "Adds dynamic banners above functions with function names",
+  "version": "0.0.2",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onLanguage:javascript"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "dynamicBanner.sayHello",
+        "title": "Say Hello from Banner"
+      }
+    ],
+    "languages": [
+      { "id": "javascript", "extensions": [".js"], "aliases": ["JavaScript"] }
+    ]
+  }
+}
